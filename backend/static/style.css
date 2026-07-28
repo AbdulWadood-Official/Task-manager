@@ -1,0 +1,101 @@
+/* ------------------------------------------------
+style.css — makes our Task Manager look friendly!
+------------------------------------------------- */
+* {
+box-sizing: border-box;
+font-family: "Segoe UI", Arial, sans-serif;
+}
+body {
+margin: 0;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+padding-top: 60px;
+background: linear-gradient(135deg, #6dd5ed, #2193b0);
+}
+.container {
+background: white;
+border-radius: 16px;
+padding: 32px;
+width: 90%;
+max-width: 480px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+h1 {
+text-align: center;
+color: #2193b0;
+margin-top: 0;
+}
+/* The add-task form */
+#task-form {
+display: flex;
+gap: 8px;
+margin-bottom: 8px;
+}
+#task-input {
+flex: 1;
+padding: 10px 12px;
+border: 2px solid #ddd;
+border-radius: 8px;
+font-size: 16px;
+}
+#task-input:focus {
+outline: none;
+border-color: #2193b0;
+}
+button {
+cursor: pointer;
+border: none;
+border-radius: 8px;
+font-size: 15px;
+padding: 10px 14px;
+transition: transform 0.1s ease;
+}
+button:hover {
+transform: scale(1.05);
+}
+#task-form button {
+background: #2193b0;
+color: white;
+font-weight: bold;
+}
+.error {
+color: #d33;
+min-height: 20px;
+margin: 4px 0 12px;
+font-size: 14px;
+
+}
+/* The task list */
+#task-list {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+#task-list li {
+display: flex;
+align-items: center;
+gap: 10px;
+padding: 10px;
+border-bottom: 1px solid #eee;
+}
+#task-list li.completed .task-title {
+text-decoration: line-through;
+color: #aaa;
+}
+.task-title {
+flex: 1;
+word-break: break-word;
+}
+.edit-btn,
+.delete-btn {
+background: transparent;
+font-size: 16px;
+}
+.delete-btn:hover {
+background: #ffe0e0;
+}
+.edit-btn:hover {
+background: #e0f2ff;
+}
